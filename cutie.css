@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8fff8; /* light green background */
+    margin: 0;
+    padding: 20px;
+    color: #2e7d32; /* dark green text */
+    
+}
+
+h1 {
+    text-align: center;
+    font-family: "press Start 2P";
+    color: #0a9211;
+    margin-bottom: 30px;
+}
+
+nav {
+    max-width: 340px;
+    margin: 0 auto;
+}
+
+#navigation {
+    list-style:circle;
+    padding: 0;
+    margin: 0;
+}
+
+.buttons {
+    margin: 10px 0;
+}
+
+.buttons a {
+  display: block;
+  padding: 14px 20px;
+  background-color: white;
+  color: #2e7d32;
+  text-decoration: none;
+  font-family: "Audiowide";
+  font-weight: bold;
+  border: 2px solid #4CAF50;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  animation: boxBounce 1s infinite;
+}
+
+.buttons a:hover {
+    background-color: red;
+    color: white;
+    border-color: darkgreen;
+    animation: boxBounce 0.4s;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    animation-play-state: paused; 
+    transform: translate(11px, -10px);
+
+}
+
+@keyframes boxBounce {
+  0%   { transform: translateY(-5px); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(-5px); }
+}
+
+
+
+hr {
+    border: none;
+    height: 3px;
+    background: #4CAF50;
+    margin: 15px 0;
+    border-radius: 3px;
+}
+
+p{
+    text-align: center;
+    font-family: "press Start 2P";
+    text-shadow: -2px 2px 0px rgb(209, 68, 68);
+    color: #0a9211;
+    margin-bottom: 30px;
+
+
+}
+
+/* Slightly darker green for Java/HTML section separators */
+.group2 hr {
+    background: #388E3C;
+}
+
+
+
+/* mobile responsive */
+@media screen and (max-width:600px){
+
+  body{
+    font-size:14px;
+  }
+
+  img{
+    max-width:100%;
+    height:auto;
+  }
+
+}
+
+.bounce-text span {
+  display: inline-block;
+  animation: bounce 1s infinite;
+  font-size: 2.5rem;
+  color: lime;
+  animation: bounce 0.4s ease infinite alternate;
+  text-shadow: 0 7px 10px rgb(255, 0, 0);
+}
+
+/* delay bawat word */
+.bounce-text span:nth-child(1) { animation-delay: 0s; }
+.bounce-text span:nth-child(2) { animation-delay: 0.2s; }
+.bounce-text span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes bounce {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+
+
+
+
+
+
+

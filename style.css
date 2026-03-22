@@ -1,0 +1,267 @@
+/* body style */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fff8;
+  margin: 0;
+  padding: 20px;
+}
+
+h1{
+    color:rgb(8, 103, 180);
+    text-shadow: -13px 13px 0px rgb(18, 2, 88);
+    font-family: "Audiowide";
+    font-size: 120px;
+    background-color:bisque;
+
+ }
+
+p{
+    color: #786C3B;
+    font-family: "Pixelify Sans";
+    font-size: 100px;
+    margin: 20px;
+    margin-left: 35px;
+    padding-top: 20px;
+    padding-left:35px;
+    padding-right:20px;
+    padding-bottom:20px;  
+ }
+
+img{
+   margin: 20px;
+   padding-top: 20px;
+   padding-left:30px;
+   padding-right:20px;
+   padding-bottom:20px;
+        
+}
+
+b{
+   color: #0D4715;
+
+ }
+
+li{
+   color: #254F22;
+   font-size: x-large;
+   margin: 20px;
+   padding-left:30px;
+   padding-right:20px;
+
+ }
+
+h2 {
+   color:#6E5034;
+   text-shadow: -9px 9px 0px rgb(194, 194, 163);
+   font-family: "press Start 2P";
+   font-size: 80px;
+
+ }
+
+
+h3{
+    color:#6E5034;
+    text-shadow: -20px 20px 0px greenyellow;
+    font-family: "press Start 2P";
+    font-size: 250px;
+    font-size: bold;
+    
+ }
+
+h4{ 
+    color:#6E5034;
+    text-shadow: -20px 20px 0px greenyellow;
+    font-family: "press Start 2P";
+    font-size: 250px;
+    font-size: bold;
+    padding-left: 30px;
+
+ }
+
+h5{
+    color:#6E5034;
+    text-shadow: -20px 20px 0px greenyellow;
+    font-family: "press Start 2P";
+    font-size: 250px;
+    font-weight: bold;
+    padding-left: 27px;
+   
+
+ }
+
+h6{
+   color:#6d5034;
+   text-shadow: -10px 10px 0px beige;
+   font-family: "press Start 2P";
+   font-size: 80px;
+   margin-left: 20px;
+   padding-left: 20px;
+
+
+ }
+
+body{
+    background: linear-gradient(skyblue, lightgreen);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+ }
+
+
+li{
+    color: #786C3B;
+    font-size: 100px;
+    font-family: "Pixelify Sans";
+    margin-left: 100px;
+    padding-top: 20px;
+    padding-left:35px;
+    padding-right:20px;
+    padding-bottom:20px;  
+
+} 
+
+/* NAV */
+nav {
+  text-align: center;
+  margin-top: 20px;
+}
+
+
+/* TITLE CONTAINER */
+.title {
+  text-align: center;
+  margin-top: 80px;
+}
+
+/* INTRODUCTION */
+.title h3 {
+  font-size: 250px;
+  margin: 30px 0;
+  color: green;
+  text-shadow: -20px 20px 0px greenyellow;
+}
+
+/* OF (middle) */
+.title h4 {
+  font-size: 250px;
+  margin: 70px 0; /* spacing sa gitna */
+  color: green;
+  text-shadow: -20px 20px 0px greenyellow;
+}
+
+/* PROGRAMMING */
+.title h5 {
+  font-size: 250px;
+  margin: 30px 0;
+  color: green;
+  text-shadow: -20px 20px 0px greenyellow;
+}
+
+/* OPTIONAL ANIMATION */
+.title h3,
+.title h4,
+.title h5 {
+  animation: float 2s ease-in-out infinite;
+}
+
+/* animation movement */
+@keyframes float {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* LESSOPN 1 */
+
+nav {
+  background: linear-gradient(to right, #6ec1e4, #8fd3f4);
+  padding: 20px 0;
+  text-align: center;
+}
+
+/* remove underline link */
+nav a {
+  text-decoration:none;
+}
+
+/* BY letter */
+.bounce-text span {
+  display: inline-block;
+  font-size: 80px;
+  color: green;
+  animation: bounce 0.5s infinite alternate;
+}
+
+/* wave delay */
+.bounce-text span:nth-child(1) { animation-delay: 0s; }
+.bounce-text span:nth-child(2) { animation-delay: 0.05s; }
+.bounce-text span:nth-child(3) { animation-delay: 0.1s; }
+.bounce-text span:nth-child(4) { animation-delay: 0.15s; }
+.bounce-text span:nth-child(5) { animation-delay: 0.2s; }
+.bounce-text span:nth-child(6) { animation-delay: 0.25s; }
+.bounce-text span:nth-child(7) { animation-delay: 0.3s; }
+.bounce-text span:nth-child(8) { animation-delay: 0.35s; }
+.bounce-text span:nth-child(9) { animation-delay: 0.4s; }
+.bounce-text span:nth-child(10){ animation-delay: 0.45s; }
+
+/* bounce animation */
+@keyframes bounce {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-10px);
+  }
+}
+
+
+/* MOBILE RESPONSIVE */
+@media screen and (max-width: 600px) {
+
+  body {
+    padding: 10px;
+  }
+
+  /* TITLE (INTRODUCTION OF PROGRAMMING) */
+  .title h3 {
+    font-size: 28px;
+  }
+
+  .title h4 {
+    font-size: 20px;
+    margin: 30px 0;
+  }
+
+  .title h5 {
+    font-size: 28px;
+  }
+
+  /* NAV (LESSON 1) */
+  .bounce-text span {
+    font-size: 20px;
+  }
+
+  /* PARAGRAPH TEXT */
+  p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* HEADINGS (Computer Programming etc.) */
+  h1 {
+    font-size: 18px;
+  }
+
+  /* BOX WIDTH FIX */
+  .buttons a {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* IMAGE FIX */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+}
